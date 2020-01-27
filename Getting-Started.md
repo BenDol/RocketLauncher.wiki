@@ -21,7 +21,7 @@ On the client you will need to supply the rocket launcher exe and `update.xml` f
   
 </Updates>
 ```
-You will need to replace the `url` attribute with your update server address, this will point to the server directory file, which can also be configured or you can leave it as the default `server.xml`.
+You will need to replace the `url` attribute with your update server address, this will point to the server director file, which can also be configured or you can leave it as the default `server.xml`.
 
 ## Server
 
